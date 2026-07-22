@@ -1,6 +1,5 @@
-## Hi there I'm Roni👋
+## Hi there, I'm Roni 👋
 
-I'm a CS student who enjoys creating full-stack and AI-focused projects.
-I like building things that are simple, practical, and actually useful.
+I enjoy building web apps, interactive experiences, and small products that people genuinely enjoy using.
 
-I explore a lot around backend development, machine learning, and automation — anything that helps me turn ideas into working products.
+From creative websites to developer tools, I love turning ideas into polished projects while constantly learning along the way.
